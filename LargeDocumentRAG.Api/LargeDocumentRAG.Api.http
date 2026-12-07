@@ -1,0 +1,14 @@
+@LargeDocumentRAG.Api_HostAddress = http://localhost:5163
+@accessToken = replace-with-a-valid-access-token
+
+###
+# Check API and RAG service readiness
+GET {{LargeDocumentRAG.Api_HostAddress}}/api/health
+Authorization: Bearer {{accessToken}}
+Accept: application/json
+
+###
+# List uploaded documents
+GET {{LargeDocumentRAG.Api_HostAddress}}/api/documents
+Authorization: Bearer {{accessToken}}
+Accept: application/json

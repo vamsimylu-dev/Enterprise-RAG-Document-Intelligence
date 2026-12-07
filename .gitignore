@@ -1,0 +1,28 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Local document data and legacy RAG files
+documents/
+vectors.json
+json-backups/
+
+# Local pgvector source/build files
+pgvector/
+
+# Local development configuration and secrets
+.env
+.env.*
+appsettings.Development.json
+
+# Diagnostic logs and temporary backups
+*.log
+*.bak
+*.backup
+*.tmp
+
+# Local uploaded documents and generated metadata
+**/uploads/

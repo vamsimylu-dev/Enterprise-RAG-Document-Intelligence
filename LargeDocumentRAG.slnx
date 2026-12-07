@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LargeDocumentRAG.Api/LargeDocumentRAG.Api.csproj" />
+  <Project Path="LargeDocumentRAG.csproj" />
+</Solution>
